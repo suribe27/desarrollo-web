@@ -16,3 +16,13 @@ h2 {
 h3 {
     color: darkorange;
 }
+
+p {
+    max-width: 800px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+img {
+    margin: 20px;
+}
